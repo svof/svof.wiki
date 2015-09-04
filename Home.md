@@ -1,1 +1,1 @@
-Welcome to the svof wiki!
+Welcome to the svof wiki! See individual pages on the left.
