@@ -1,0 +1,1 @@
+[m&mf](https://github.com/m-mf/m-mf) is a sister system to Svof, and is the basis of the Svof engine, with accomodations for Lusternia. Some m&mf features are absent though, such as multiclass, so have a look at the other Lusternian system if you're creating a new system to deal with something new in Svof.
