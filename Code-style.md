@@ -3,6 +3,8 @@ Hard rules:
 * thus no tabs
 * braces for calling a function always come after the function (ie, myfunction() and not myfunction ())
 * hardcoded wrapping isn't used, except in cases where it'll help with logic readability (ie many "or" statements, splitting up one per line is okay)
+* published functions are generally lower case
++ svo configuration options are generally lower case
 
 Undefined:
 * when defining a function as a variable braces have or don't have a space before them (ie, functionname = function() or functionname = function ())
