@@ -15,5 +15,6 @@ Gymosphere  | Dochitha
 Datyriam    | ?
 lisbethae   | ?
 Noranne     | Noranne
+OscarTG     | Klendathu
 
 If you are not included in this page, want to get deleted, change anyting, feel free to notify Keneanung.
