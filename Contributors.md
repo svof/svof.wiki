@@ -5,7 +5,7 @@ Contributor | Achaean Name
 alex-d-schroder | ?
 bbailey     | ?
 bunster     | ?
-Datyriam    | ?
+Datyriam    | Tharvis
 Gymosphere  | Dochitha
 keneanung   | Keneanung
 lisbethae   | ?
