@@ -8,7 +8,7 @@ bunster     | ?
 Datyriam    | Tharvis
 Gymosphere  | Dochitha
 keneanung   | Keneanung
-lisbethae   | ?
+lisbethae   | Lisbethae
 Noranne     | Noranne
 OscarTG     | Klendathu
 pathurs     | Pathers
@@ -19,4 +19,4 @@ Tsagh       | Spetum
 vadi2       | Vadimuses
 zylvyn      | ?
 
-If you are not included in this page, want to get deleted, change anyting, feel free to notify Keneanung.
+If you are not included in this page, want to get deleted, change anything, feel free to notify Keneanung.
