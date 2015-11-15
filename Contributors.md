@@ -15,6 +15,7 @@ pathurs     | Pathers
 QwindorRousseau | Qwindor
 Seifur      | Seifur
 slester     | ?
+Tsagh       | Spetum
 vadi2       | Vadimuses
 zylvyn      | ?
 
