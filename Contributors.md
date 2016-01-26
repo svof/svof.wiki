@@ -7,6 +7,7 @@ bbailey     | ?
 bunster     | ?
 Datyriam    | Tharvis
 Gymosphere  | Dochitha
+johndahlstrom | Kaervus
 keneanung   | Keneanung
 lisbethae   | Lisbethae
 Noranne     | Noranne
@@ -14,9 +15,9 @@ OscarTG     | Klendathu
 pathurs     | Pathers
 QwindorRousseau | Qwindor
 Seifur      | Seifur
-slester     | ?
+slester     | Ryldagh
 Tsagh       | Spetum
 vadi2       | Vadimuses
 zylvyn      | ?
 
-If you are not included in this page, want to get deleted, change anything, feel free to notify Keneanung.
+If you are not included on this page, want to get deleted, change anything, feel free to notify Keneanung.
