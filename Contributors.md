@@ -15,9 +15,9 @@ OscarTG     | Klendathu
 pathurs     | Pathers
 QwindorRousseau | Qwindor
 Seifur      | Seifur
-slester     | Ryldagh
+slester     | ?
 Tsagh       | Spetum
 vadi2       | Vadimuses
-zylvyn      | ?
+zylvyn      | Ryldagh
 
 If you are not included on this page, want to get deleted, change anything, feel free to notify Keneanung.
