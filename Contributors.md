@@ -4,8 +4,10 @@ Contributor | Achaean Name
 ------------|--------------
 alex-d-schroder | ?
 bbailey     | ?
-bunster     | ?
+bunster     | Neidhart
 Datyriam    | Tharvis
+Ditsypop    | Cesarina
+Esync7      | Aerek
 Gymosphere  | Dochitha
 johndahlstrom | Kaervus
 keneanung   | Keneanung
