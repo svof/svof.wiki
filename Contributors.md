@@ -14,6 +14,7 @@ johndahlstrom | Kaervus
 keneanung   | Keneanung
 K1ngSpad3z  | Kriex
 lisbethae   | Lisbethae
+ndsamuelson | Colgano
 Noranne     | Noranne
 OscarTG     | Klendathu
 pathurs     | Pathers
